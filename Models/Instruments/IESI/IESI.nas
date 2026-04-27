@@ -37,7 +37,7 @@ var qnh_inhg = props.globals.getNode("/instrumentation/altimeter/setting-inhg");
 var canvas_IESI_base = {
 	init: func(canvas_group, file) {
 		var font_mapper = func(family, weight) {
-			return "LiberationFonts/LiberationSans-Regular.ttf";
+			return "Aircraft/Airbus_A330/Models/Instruments/Common/fonts/ECAMFontRegular.ttf";
 		};
 		
 		canvas.parsesvg(canvas_group, file, {"font-mapper": font_mapper});

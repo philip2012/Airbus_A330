@@ -97,7 +97,7 @@ var rate = props.globals.getNode("/systems/acconfig/options/uecam-rate", 1);
 var canvas_upperECAM_base = {
 	init: func(canvas_group, file) {
 		var font_mapper = func(family, weight) {
-			return "LiberationFonts/LiberationSans-Regular.ttf";
+			return "Aircraft/Airbus_A330/Models/Instruments/Common/fonts/ECAMFontRegular.ttf";
 		};
 
 		canvas.parsesvg(canvas_group, file, {"font-mapper": font_mapper});
@@ -981,7 +981,7 @@ var canvas_upperECAM_pwrr = {
 var canvas_upperECAM_test = {
 	init: func(canvas_group, file) {
 		var font_mapper = func(family, weight) {
-			return "LiberationFonts/LiberationSans-Regular.ttf";
+			return "Aircraft/Airbus_A330/Models/Instruments/Common/fonts/ECAMFontRegular.ttf";
 		};
 
 		canvas.parsesvg(canvas_group, file, {"font-mapper": font_mapper});
