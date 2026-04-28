@@ -33,7 +33,7 @@ var init = func {
 		.setDrawMode( canvas.Text.TEXT )
 		.setTranslation(style.text_offset)
 		.setText(text)
-		.setFont("Aircraft/Airbus_A330/Models/Instruments/Common/fonts/ECAMFontRegular.ttf")
+		.setFont("LiberationFonts/LiberationSans-Regular.ttf")
 		.setColor(style.label_font_color)
 		.setFontSize(style.label_font_size);
 

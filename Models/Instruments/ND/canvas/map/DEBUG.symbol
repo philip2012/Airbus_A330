@@ -11,7 +11,7 @@ var init = func {
     me.text_wps = me.element.createChild("text", "dbg-text-" ~ me.model.id)
     .setDrawMode( canvas.Text.TEXT )
     .setText(me.model.id)
-    .setFont("Aircraft/Airbus_A330/Models/Instruments/Common/fonts/ECAMFontRegular.ttf")
+    .setFont("LiberationFonts/LiberationSans-Regular.ttf")
     .setFontSize(28)
     .setTranslation(25,15)
     .setColor(1,0,0);

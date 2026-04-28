@@ -42,7 +42,7 @@ setprop("/instrumentation/du/du4-test-amount", 0);
 var canvas_lowerECAM_base = {
 	init: func(canvas_group, file) {
 		var font_mapper = func(family, weight) {
-			return "Aircraft/Airbus_A330/Models/Instruments/Common/fonts/ECAMFontRegular.ttf";
+			return "LiberationFonts/LiberationSans-Regular.ttf";
 		};
 
 		canvas.parsesvg(canvas_group, file, {"font-mapper": font_mapper});
@@ -700,7 +700,7 @@ var canvas_lowerECAM_fctl = {
 var canvas_lowerECAM_test = {
 	init: func(canvas_group, file) {
 		var font_mapper = func(family, weight) {
-			return "Aircraft/Airbus_A330/Models/Instruments/Common/fonts/ECAMFontRegular.ttf";
+			return "LiberationFonts/LiberationSans-Regular.ttf";
 		};
 
 		canvas.parsesvg(canvas_group, file, {"font-mapper": font_mapper});

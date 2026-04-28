@@ -49,7 +49,7 @@ var init = func {
     me.text_wps = wp_group.createChild("text", "wp-text-" ~ me.model.idx)
     .setDrawMode( canvas.Text.TEXT )
     .setText(me.model.name)
-    .setFont("Aircraft/Airbus_A330/Models/Instruments/Common/fonts/ECAMFontRegular.ttf")
+    .setFont("LiberationFonts/LiberationSans-Regular.ttf")
     .setFontSize(28)
     .setTranslation(25,15)
     .setColor(1,1,1);
@@ -72,7 +72,7 @@ var init = func {
         me.text_alt = wp_group.createChild("text", "wp-alt-text-" ~ me.model.idx)
         .setDrawMode( canvas.Text.TEXT )
         .setText(cstr_txt)
-        .setFont("Aircraft/Airbus_A330/Models/Instruments/Common/fonts/ECAMFontRegular.ttf")
+        .setFont("LiberationFonts/LiberationSans-Regular.ttf")
         .setFontSize(28)
         .setTranslation(25,15);
     }

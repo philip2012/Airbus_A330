@@ -150,7 +150,7 @@ var du6_test_amount = props.globals.initNode("/instrumentation/du/du6-test-amoun
 var canvas_PFD_base = {
 	init: func(canvas_group, file) {
 		var font_mapper = func(family, weight) {
-			return "Aircraft/Airbus_A330/Models/Instruments/Common/fonts/ECAMFontRegular.ttf";
+			return "LiberationFonts/LiberationSans-Regular.ttf";
 		};
 
 		canvas.parsesvg(canvas_group, file, {"font-mapper": font_mapper});
@@ -1139,7 +1139,7 @@ var canvas_PFD_2 = {
 var canvas_PFD_1_test = {
 	init: func(canvas_group, file) {
 		var font_mapper = func(family, weight) {
-			return "Aircraft/Airbus_A330/Models/Instruments/Common/fonts/ECAMFontRegular.ttf";
+			return "LiberationFonts/LiberationSans-Regular.ttf";
 		};
 
 		canvas.parsesvg(canvas_group, file, {"font-mapper": font_mapper});
@@ -1183,7 +1183,7 @@ var canvas_PFD_1_test = {
 var canvas_PFD_2_test = {
 	init: func(canvas_group, file) {
 		var font_mapper = func(family, weight) {
-			return "Aircraft/Airbus_A330/Models/Instruments/Common/fonts/ECAMFontRegular.ttf";
+			return "LiberationFonts/LiberationSans-Regular.ttf";
 		};
 
 		canvas.parsesvg(canvas_group, file, {"font-mapper": font_mapper});
@@ -1224,7 +1224,7 @@ var canvas_PFD_2_test = {
 var canvas_PFD_1_mismatch = {
 	init: func(canvas_group, file) {
 		var font_mapper = func(family, weight) {
-			return "Aircraft/Airbus_A330/Models/Instruments/Common/fonts/ECAMFontRegular.ttf";
+			return "LiberationFonts/LiberationSans-Regular.ttf";
 		};
 
 		canvas.parsesvg(canvas_group, file, {"font-mapper": font_mapper});
@@ -1255,7 +1255,7 @@ var canvas_PFD_1_mismatch = {
 var canvas_PFD_2_mismatch = {
 	init: func(canvas_group, file) {
 		var font_mapper = func(family, weight) {
-			return "Aircraft/Airbus_A330/Models/Instruments/Common/fonts/ECAMFontRegular.ttf";
+			return "LiberationFonts/LiberationSans-Regular.ttf";
 		};
 
 		canvas.parsesvg(canvas_group, file, {"font-mapper": font_mapper});

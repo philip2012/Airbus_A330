@@ -10,7 +10,7 @@ var NOTHING = func nil;
 canvas.NDStyles["Airbus"] = {
 	font_mapper: func(family, weight) {
 		if( family == "Liberation Sans" and weight == "normal" )
-			return "Aircraft/Airbus_A330/Models/Instruments/Common/fonts/ECAMFontRegular.ttf";
+			return "LiberationFonts/LiberationSans-Regular.ttf";
 	},
 
 	# where all the symbols are stored
@@ -350,7 +350,7 @@ canvas.NDStyles["Airbus"] = {
 					me.text_ndb = me.element.createChild("text")
 					.setDrawMode( canvas.Text.TEXT )
 					.setText(me.model.id)
-					.setFont("Aircraft/Airbus_A330/Models/Instruments/Common/fonts/ECAMFontRegular.ttf")
+					.setFont("LiberationFonts/LiberationSans-Regular.ttf")
 					.setFontSize(28)
 					.setTranslation(25,10);
 					me.ndb_sym = me.element.createChild("path");
